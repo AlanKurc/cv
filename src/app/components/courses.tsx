@@ -26,12 +26,12 @@ function CoursesItem({ courses }: EducationItemProps) {
 }
 
 interface CoursesListProps {
-    courses: readonly EducationEntry[];
+  courses: readonly EducationEntry[];
 }
 
 export function Courses({ courses }: CoursesListProps) {
   return (
-    <Section title={SECTION_TITLES.courses} titleId="education-section">
+    <Section title={SECTION_TITLES.courses} titleId="courses-section">
       <div className="space-y-4 print:space-y-1">
         {courses.map((item) => (
           <article

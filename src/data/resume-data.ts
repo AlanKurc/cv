@@ -5,8 +5,7 @@ export const RESUME_DATA: ResumeData = {
   name: "Alan Luis Kurc",
   location: "Buenos Aires, Argentina",
   locationLink: "https://www.google.com/maps/place/Buenos+Aires",
-  about:
-    "Software Engineer at Mercado Libre.",
+  about: "Software Engineer at Mercado Libre.",
   summary:
     "I live in Buenos Aires, Argentina. I have an associate's degree in multimedia design and have taken many courses in software engineering. I enjoy playing basketball, exploring new places while traveling, taking photos, watch F1 and 3D printing. I consider myself a very calm person, but also competitive.",
   avatar,
@@ -78,7 +77,14 @@ export const RESUME_DATA: ResumeData = {
     {
       company: "Mercado Libre",
       link: "https://www.mercadolibre.com",
-      badges: ["TypeScript", "React", "Node.js", "Jest", "LTP", "AI Engineering"],
+      badges: [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Jest",
+        "LTP",
+        "AI Engineering",
+      ],
       title: "Software Engineer",
       start: "Apr 2022",
       end: null,
@@ -106,7 +112,14 @@ export const RESUME_DATA: ResumeData = {
     {
       company: "ESET Latinoamérica",
       link: "https://www.eset.com/latam/",
-      badges: ["HTML/CSS", "Bootstrap 4", "PHP/Magento", "Laravel", "TYPO3", "jQuery"],
+      badges: [
+        "HTML/CSS",
+        "Bootstrap 4",
+        "PHP/Magento",
+        "Laravel",
+        "TYPO3",
+        "jQuery",
+      ],
       title: "Full-stack Developer",
       start: "May 2021",
       end: "Apr 2022",
@@ -150,22 +163,22 @@ export const RESUME_DATA: ResumeData = {
   ],
   projects: [
     {
-      title: 'Radio BRM',
+      title: "Radio BRM",
       techStack: ["React Native", "Typescript"],
-      description: 'Mobile app for a streaming radio',
-      link: 'https://play.google.com/store/apps/details?id=com.borderetro.radio',
+      description: "Mobile app for a streaming radio",
+      link: "https://play.google.com/store/apps/details?id=com.borderetro.radio",
     },
     {
-      title: 'Genzo',
+      title: "Genzo",
       techStack: ["NextJs", "Typescript", "MySQL", "PHP"],
-      description: 'Catering equipment supplier',
-      link: 'https://genzo.com.ar/',
+      description: "Catering equipment supplier",
+      link: "https://genzo.com.ar/",
     },
     {
-      title: 'Spectra Technologies',
+      title: "Spectra Technologies",
       techStack: ["HTML/CSS", "MySQL", "PHP"],
-      description: 'Real-time GPS for competitive race cars',
-      link: 'https://www.spectra-tec.com/',
+      description: "Real-time GPS for competitive race cars",
+      link: "https://www.spectra-tec.com/",
     },
     {
       title: "The Football Management Institute - Madrid",

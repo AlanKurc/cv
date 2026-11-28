@@ -128,6 +128,7 @@ const showing = (title) =>
 const entryName = {
   work: ({ company }) => company,
   education: ({ school }) => school,
+  courses: ({ school }) => school,
   projects: ({ title }) => title,
 };
 const entryNames = Object.keys(SECTION_TITLES)

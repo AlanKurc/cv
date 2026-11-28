@@ -65,6 +65,15 @@ const sections: Record<SectionKey, (data: ResumeData) => Block[]> = {
       highlights: [],
       tags: [],
     })),
+  courses: ({ courses }) =>
+    courses.map((course) => ({
+      kind: "entry",
+      name: course.school,
+      dates: dates(course.start, course.end),
+      role: course.degree,
+      highlights: [],
+      tags: [],
+    })),
   skills: ({ skills }) => [{ kind: "tags", tags: skills }],
   projects: ({ projects }) =>
     projects.map((project) => ({
