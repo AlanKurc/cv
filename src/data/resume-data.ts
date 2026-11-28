@@ -50,6 +50,12 @@ export const RESUME_DATA: ResumeData = {
   courses: [
     {
       school: "Centro de E-Learning UTN FRBA",
+      degree: "DevOps, integración y agilidad continua",
+      start: "2026",
+      end: "2026",
+    },
+    {
+      school: "Centro de E-Learning UTN FRBA",
       degree: "Diplomatura en Programación Web Full Stack con React Js",
       start: "2020",
       end: "2021",
